@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./future-is-now.svg" alt="Future is now, in glowing pink letters" width="100%">
+  <img src="./happy-new-year.svg" alt="Happy New Year, in glowing gold letters" width="510">
 </p>
