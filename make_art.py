@@ -41,7 +41,7 @@ def intro():
                 f'<g opacity="0"><animate attributeName="opacity" dur="{total}s" repeatCount="indefinite" calcMode="discrete" '
                 f'keyTimes="0;{i / len(LINES):.4f};{min((i + 1) / len(LINES), .9999):.4f}" values="0;1;0"/>'
                 f'<rect x="{x0 + 3}" y="19" width="3" height="27" fill="#ffc13d">{anim("x", lambda k: str(x0 + 3 + k * cw))}</rect></g>')
-    save("intro.svg", w, h, ". ".join(LINES), out)
+    save("about.svg", w, h, ". ".join(LINES), out)
 
 
 def stack():
@@ -55,7 +55,7 @@ def stack():
                 f'<text x="{x + 32}" y="32" font-family="{MONO}" font-size="17" font-weight="600" fill="#ffe9a8" '
                 f'textLength="{len(name) * cw}" lengthAdjust="spacingAndGlyphs">{name}</text>')
         x += pw + gap
-    save("stack.svg", x - gap + 6, h, "Tech stack: " + ", ".join(STACK), out)
+    save("skills.svg", x - gap + 6, h, "Tech stack: " + ", ".join(STACK), out)
 
 
 def snake():
