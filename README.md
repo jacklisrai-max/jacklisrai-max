@@ -2,7 +2,7 @@
   <img src="./happy-new-year.svg" alt="Happy New Year, in glowing gold letters" width="510">
 </p>
 <p align="center">
-  <img src="./intro.svg" alt="Hi, I'm coco. I build backends with PHP and Laravel. REST APIs, MySQL and tests." width="560">
+  <a href="https://t.me/cocojackli"><img src="./intro.svg" alt="Hi, I'm coco. I build backends with PHP and Laravel. REST APIs, MySQL and tests. Telegram: @cocojackli" width="560"></a>
 </p>
 <p align="center">
   <img src="./stack.svg" alt="Tech stack: PHP, Laravel, MySQL, REST API, PHPUnit, Git" width="640">

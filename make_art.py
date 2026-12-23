@@ -1,10 +1,11 @@
 """Redraws the profile images. Needs Python 3 and a logged-in GitHub CLI.
-Run it, then commit the changed .svg files:  python make_art.py"""
-import json, math, pathlib, random, subprocess
+Redraw everything:      python make_art.py
+Redraw only the snake:  python make_art.py snake"""
+import json, math, pathlib, random, subprocess, sys
 from xml.dom import minidom
 
 USER = "jacklisrai-max"
-LINES = ["Hi, I'm coco", "I build backends with PHP and Laravel", "REST APIs, MySQL and tests"]
+LINES = ["Hi, I'm coco", "I build backends with PHP and Laravel", "REST APIs, MySQL and tests", "Telegram: @cocojackli"]
 STACK = ["PHP", "Laravel", "MySQL", "REST API", "PHPUnit", "Git"]
 HERE = pathlib.Path(__file__).resolve().parent
 MONO = "Consolas,Menlo,'DejaVu Sans Mono',monospace"
@@ -142,5 +143,6 @@ def skyline():
 
 if __name__ == "__main__":
     for make in (intro, stack, snake, skyline):
-        make()
-        print("made", make.__name__)
+        if len(sys.argv) == 1 or make.__name__ in sys.argv[1:]:
+            make()
+            print("made", make.__name__)
