@@ -1,0 +1,27 @@
+name: Update snake
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Redraw the snake
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 make_art.py snake
+      - name: Commit if it changed
+        run: |
+          git diff --quiet -- snake.svg && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update snake" -- snake.svg
+          git push
