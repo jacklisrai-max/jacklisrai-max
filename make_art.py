@@ -5,8 +5,8 @@ import json, math, pathlib, random, subprocess, sys
 from xml.dom import minidom
 
 USER = "jacklisrai-max"
-LINES = ["Hi, I'm coco", "I build backends with PHP and Laravel", "REST APIs, MySQL and tests", "Telegram: @cocojackli"]
-STACK = ["PHP", "Laravel", "MySQL", "REST API", "PHPUnit", "Git"]
+LINES = ["Hi, I'm coco", "I'm a Senior AI Engineer", "LLM apps, RAG and AI agents", "Telegram: @cocojackli"]
+STACK = ["Python", "PyTorch", "LLMs", "RAG", "AI Agents", "Docker"]
 HERE = pathlib.Path(__file__).resolve().parent
 MONO = "Consolas,Menlo,'DejaVu Sans Mono',monospace"
 GOLD = ('<linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="{w}" y2="0">'
